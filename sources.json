@@ -1,0 +1,1585 @@
+{
+  "MortalityRate.bin": {
+    "bytes": 171948,
+    "group": "matrix",
+    "range": [
+      29491963,
+      29663910
+    ],
+    "sha256": "f903eed092150b5723acc6bc923398513b41caf2cc0c8999604361ef47ad1de0",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "TotalPop.bin": {
+    "bytes": 333513,
+    "group": "matrix",
+    "range": [
+      11403545396,
+      11403878908
+    ],
+    "sha256": "64d4ab493ff4334cbdf5cf1c359a6c31d42785b1740b47a654203125e43554e6",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "bench/2025ef_ghg-1S_v6_11g.12US2.yearlyavg.LST.aconc.ncf.gz": {
+    "bytes": 15370771,
+    "group": "epa",
+    "sha256": "a526293aa8272f94d5046745f1ec3cfb3eb77203110f670d7291107b2d9fda37",
+    "url": "https://raw.githubusercontent.com/epa-kpc/RFMEVAL/48ddf0ec2222d961a7155c7edea3745870e36b5b/outputs/camx/2025ef_ghg-1S_v6_11g.12US2.yearlyavg.LST.aconc.ncf.gz"
+  },
+  "bench/2025ef_v6_11g.12US2.yearlyavg.LST.aconc.ncf.gz": {
+    "bytes": 11948553,
+    "group": "epa",
+    "sha256": "24f82e0ecb0b7e624684f0210dd63f3c6cefa6aac2fb91da0ffde124226b860d",
+    "url": "https://raw.githubusercontent.com/epa-kpc/RFMEVAL/48ddf0ec2222d961a7155c7edea3745870e36b5b/outputs/camx/2025ef_v6_11g.12US2.yearlyavg.LST.aconc.ncf.gz"
+  },
+  "bench/cmaq.annavg.2030rg_ctl_v5_07e.ncf": {
+    "bytes": 2350436,
+    "group": "epa",
+    "sha256": "e83986ce009fabeb46e568382699e50dd148c11ddadbf90a9456ca944326635e",
+    "url": "https://raw.githubusercontent.com/epa-kpc/RFMEVAL/48ddf0ec2222d961a7155c7edea3745870e36b5b/outputs/cmaq/cmaq.annavg.2030rg_ctl_v5_07e.ncf"
+  },
+  "bench/cmaq.annavg.2030rg_ref_v5_07e.ncf": {
+    "bytes": 2350436,
+    "group": "epa",
+    "sha256": "332e9113f76d080a8610a0d84eeefa7670a44cc0f59b44285fb60713ce9d81ba",
+    "url": "https://raw.githubusercontent.com/epa-kpc/RFMEVAL/48ddf0ec2222d961a7155c7edea3745870e36b5b/outputs/cmaq/cmaq.annavg.2030rg_ref_v5_07e.ncf"
+  },
+  "bench/inmapout_2025ef_11met_12US2.dbf.gz": {
+    "bytes": 5926249,
+    "group": "epa",
+    "sha256": "3eb645e04829772cf74a44e5147c0c030c597b0727db9c084231926dcee3b032",
+    "url": "https://raw.githubusercontent.com/epa-kpc/RFMEVAL/48ddf0ec2222d961a7155c7edea3745870e36b5b/outputs/inmap/inmapout_2025ef_11met_12US2.dbf.gz"
+  },
+  "bench/inmapout_2025ef_11met_12US2.shp.gz": {
+    "bytes": 1799060,
+    "group": "epa",
+    "sha256": "e9d8e8bdec1b5647df9b64b59f33aac131cd8262241d6017ca438b1444ad79e7",
+    "url": "https://raw.githubusercontent.com/epa-kpc/RFMEVAL/48ddf0ec2222d961a7155c7edea3745870e36b5b/outputs/inmap/inmapout_2025ef_11met_12US2.shp.gz"
+  },
+  "bench/inmapout_2025ef_ghg1S_11met_12US2.dbf.gz": {
+    "bytes": 5919557,
+    "group": "epa",
+    "sha256": "007c17934bbf43fffbe3f726edcd2e77c42d3fb4bde58d4acaf85565a4129087",
+    "url": "https://raw.githubusercontent.com/epa-kpc/RFMEVAL/48ddf0ec2222d961a7155c7edea3745870e36b5b/outputs/inmap/inmapout_2025ef_ghg1S_11met_12US2.dbf.gz"
+  },
+  "bench/inmapout_2025ef_ghg1S_11met_12US2.shp.gz": {
+    "bytes": 1799066,
+    "group": "epa",
+    "sha256": "8984d06b67d59f4d9993c519a1928b17aa9060e95c1b97a4505ce584de662f52",
+    "url": "https://raw.githubusercontent.com/epa-kpc/RFMEVAL/48ddf0ec2222d961a7155c7edea3745870e36b5b/outputs/inmap/inmapout_2025ef_ghg1S_11met_12US2.shp.gz"
+  },
+  "bench/inmapout_2030rg_ctl_07met_12US2.dbf.gz": {
+    "bytes": 5986045,
+    "group": "epa",
+    "sha256": "7bfcd32d6f600da1777c582dd78398a105787b268422c01c272ebf1eea42eeee",
+    "url": "https://raw.githubusercontent.com/epa-kpc/RFMEVAL/48ddf0ec2222d961a7155c7edea3745870e36b5b/outputs/inmap/inmapout_2030rg_ctl_07met_12US2.dbf.gz"
+  },
+  "bench/inmapout_2030rg_ctl_07met_12US2.shp.gz": {
+    "bytes": 1799064,
+    "group": "epa",
+    "sha256": "53df1637a4fb2ee3bf891dc7b235bb9cf279a0cb9d30058709ca2edae97471a0",
+    "url": "https://raw.githubusercontent.com/epa-kpc/RFMEVAL/48ddf0ec2222d961a7155c7edea3745870e36b5b/outputs/inmap/inmapout_2030rg_ctl_07met_12US2.shp.gz"
+  },
+  "bench/inmapout_2030rg_ref_07met_12US2.dbf.gz": {
+    "bytes": 5447753,
+    "group": "epa",
+    "sha256": "8b954551c45384b2077917ee1805aa4bab9171e199d4a3cfcbcf52379e24886f",
+    "url": "https://raw.githubusercontent.com/epa-kpc/RFMEVAL/48ddf0ec2222d961a7155c7edea3745870e36b5b/outputs/inmap/inmapout_2030rg_ref_07met_12US2.dbf.gz"
+  },
+  "bench/inmapout_2030rg_ref_07met_12US2.shp.gz": {
+    "bytes": 1799064,
+    "group": "epa",
+    "sha256": "f76850354d29080f9a23f0460b94def74127f149e15e8f8ef75a94bf58c865d5",
+    "url": "https://raw.githubusercontent.com/epa-kpc/RFMEVAL/48ddf0ec2222d961a7155c7edea3745870e36b5b/outputs/inmap/inmapout_2030rg_ref_07met_12US2.shp.gz"
+  },
+  "chunks/PrimaryPM25_0.1050.0": {
+    "bytes": 214206,
+    "group": "matrix",
+    "range": [
+      113501152,
+      113715357
+    ],
+    "sha256": "fd18a166d0e2651d2befbfee0d28858dfcd55df6dba045f8b88997cdbfe7d77d",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/PrimaryPM25_0.1064.0": {
+    "bytes": 207709,
+    "group": "matrix",
+    "range": [
+      116367995,
+      116575703
+    ],
+    "sha256": "f76a2e0e68a5f554e39896bce3e0cdab570cd360fd7638da0057773e0209ad34",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/PrimaryPM25_0.1095.0": {
+    "bytes": 213983,
+    "group": "matrix",
+    "range": [
+      122870173,
+      123084155
+    ],
+    "sha256": "bd9469046074a04947aafd2bf763df5ce3ff3f5a4dcdbe57c99b5fdfb70735e6",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/PrimaryPM25_0.1150.0": {
+    "bytes": 216038,
+    "group": "matrix",
+    "range": [
+      134892229,
+      135108266
+    ],
+    "sha256": "ec615e6caa356c6262c7cce9e829ad17fd6b82af377c72ec483b988c0880942d",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/PrimaryPM25_0.4715.0": {
+    "bytes": 191469,
+    "group": "matrix",
+    "range": [
+      889078212,
+      889269680
+    ],
+    "sha256": "15e65c7b87e8734b529814fcb2ddf7dcd29299cf1689d4799b206505359598e9",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/PrimaryPM25_0.4765.0": {
+    "bytes": 192241,
+    "group": "matrix",
+    "range": [
+      899076987,
+      899269227
+    ],
+    "sha256": "b6fd9051519d4f955f598c6d9db4f47d1541e49543edf2c8b13962ea9a402c68",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/SOA_0.1050.0": {
+    "bytes": 212937,
+    "group": "matrix",
+    "range": [
+      5799697964,
+      5799910900
+    ],
+    "sha256": "5ce79ce5450ea04bf30fcce5ef9fc45c25684b18b0b2a214859d6f446b5cb6cd",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/SOA_0.1064.0": {
+    "bytes": 205851,
+    "group": "matrix",
+    "range": [
+      5802553009,
+      5802758859
+    ],
+    "sha256": "0d8d6068ebc722cf3db36248ec912c4dc0e4be8716dea090cbddf9d847f0a076",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/SOA_0.1095.0": {
+    "bytes": 212973,
+    "group": "matrix",
+    "range": [
+      5809045705,
+      5809258677
+    ],
+    "sha256": "99fd28a991576cc412312d5931b716a7bffeacbf9dbdcf7d14b798de778b756b",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/SOA_0.1150.0": {
+    "bytes": 212774,
+    "group": "matrix",
+    "range": [
+      5821025945,
+      5821238718
+    ],
+    "sha256": "42615d9b9a0b8cad2b9d7206223ff00bde0423d61093fb0f573b9ede5ed6e7ae",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/SOA_0.4715.0": {
+    "bytes": 191410,
+    "group": "matrix",
+    "range": [
+      6575164032,
+      6575355441
+    ],
+    "sha256": "91412e1b3d22afa5fe8d40c0075a3c14eedbf5d7d5a13718b9aa8187e9608ff0",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/SOA_0.4765.0": {
+    "bytes": 191451,
+    "group": "matrix",
+    "range": [
+      6585165298,
+      6585356748
+    ],
+    "sha256": "02b8430ac699cb79e45731eab3e05fec6fa94309244f290c1b3cd04d2487cced",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/layers_0": {
+    "bytes": 97,
+    "group": "budget",
+    "range": [
+      11419345701,
+      11419345797
+    ],
+    "sha256": "e44c34a145b8f399c41824e7f5ab4dd4d84f5cc2530c36af6c6eff3955025e50",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/pNH4_0.1050.0": {
+    "bytes": 212041,
+    "group": "matrix",
+    "range": [
+      11496355319,
+      11496567359
+    ],
+    "sha256": "3cc84386cd9f32a992f75788fca529ccfe06d88acf4faeef3947eaeb4a5b88f4",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/pNH4_0.1064.0": {
+    "bytes": 205941,
+    "group": "matrix",
+    "range": [
+      11499211810,
+      11499417750
+    ],
+    "sha256": "70fdb2ad72616027fa73c799351918202bfcfa57fdfaec43c57546dd836e53ea",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/pNH4_0.1095.0": {
+    "bytes": 212141,
+    "group": "matrix",
+    "range": [
+      11505709129,
+      11505921269
+    ],
+    "sha256": "fb27f772ff2e0da1a4606c9e30f5137bb7761cf31afa33bf823affb59b3345e3",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/pNH4_0.1150.0": {
+    "bytes": 212208,
+    "group": "matrix",
+    "range": [
+      11517700865,
+      11517913072
+    ],
+    "sha256": "8f723379767b9ca095a432abedab933032f9b91e3553447dacafe50a627bef45",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/pNH4_0.4715.0": {
+    "bytes": 189894,
+    "group": "matrix",
+    "range": [
+      12267224455,
+      12267414348
+    ],
+    "sha256": "457bbc24cc1cf13925730912408575a913a387713ab3bea790668e6a75c90bb1",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/pNH4_0.4765.0": {
+    "bytes": 190604,
+    "group": "matrix",
+    "range": [
+      12277164800,
+      12277355403
+    ],
+    "sha256": "44635ac2bddabfe04a25cc2e3971361e9b683075e2ae9bd284fb5e342aa15126",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/pNO3_0.1050.0": {
+    "bytes": 215514,
+    "group": "matrix",
+    "range": [
+      17150476408,
+      17150691921
+    ],
+    "sha256": "16e3d2b1a4868baf913774998f169a73cd3428552a78965ff8146a2ccba62a6c",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/pNO3_0.1064.0": {
+    "bytes": 209382,
+    "group": "matrix",
+    "range": [
+      17153370121,
+      17153579502
+    ],
+    "sha256": "b8cd6e78e49139f920aff70438d2da806e24923114b5f3332798e8b4399013f2",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/pNO3_0.1095.0": {
+    "bytes": 215496,
+    "group": "matrix",
+    "range": [
+      17159955329,
+      17160170824
+    ],
+    "sha256": "1b0fd9e7d62b9ddd41a6de0c3e63335537eca3db157ab8ebc6659ac7fcaaf272",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/pNO3_0.1150.0": {
+    "bytes": 215686,
+    "group": "matrix",
+    "range": [
+      17172126084,
+      17172341769
+    ],
+    "sha256": "901490f8cdf2813306e07a5cb5b218c37015a9e56de639819834ea39138de5c0",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/pNO3_0.4715.0": {
+    "bytes": 192021,
+    "group": "matrix",
+    "range": [
+      17929211578,
+      17929403598
+    ],
+    "sha256": "ded2f2d25f2d658ad3aa3ad67dc89a8b77d16e5cb69ee7409c5c34c56e5eaabc",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/pNO3_0.4765.0": {
+    "bytes": 192791,
+    "group": "matrix",
+    "range": [
+      17939193551,
+      17939386341
+    ],
+    "sha256": "90fc01829df2b9c87901f4e138e5980ddb214202b3096650ee2732834b122b94",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/pSO4_.zarray": {
+    "bytes": 442,
+    "group": "matrix",
+    "range": [
+      22746831693,
+      22746832134
+    ],
+    "sha256": "12268f4dc7ebdb8fab441ecd86c19824a337f8150c444ec53e4224b67ad04f5a",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/pSO4_0.0.0": {
+    "bytes": 98847,
+    "group": "matrix",
+    "range": [
+      22746832401,
+      22746931247
+    ],
+    "sha256": "abb87e67cf4a95f2cd3af3db8e60b6f9263bdb9e755bda9c353d755a745216dd",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/pSO4_0.10482.0": {
+    "bytes": 223,
+    "group": "matrix",
+    "range": [
+      22823520001,
+      22823520223
+    ],
+    "sha256": "0c1cca628d76f10851877fdf1f5fbbf2bfe58be5228b679ccfedbc9fd59b9567",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/pSO4_0.1050.0": {
+    "bytes": 215063,
+    "group": "matrix",
+    "range": [
+      22823862407,
+      22824077469
+    ],
+    "sha256": "4e9a013f1dfa348be825836bae3110cd834c29826f497c242be73352256aed6b",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/pSO4_0.1064.0": {
+    "bytes": 207045,
+    "group": "matrix",
+    "range": [
+      22826729297,
+      22826936341
+    ],
+    "sha256": "fbbb783d60b596bf79a73af21d4450ee9160ab2964cc72794e11df779e133859",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/pSO4_0.1095.0": {
+    "bytes": 214090,
+    "group": "matrix",
+    "range": [
+      22833224773,
+      22833438862
+    ],
+    "sha256": "3cef02ce0d28b05b32f14e91f2f7b99d06c8a82a80bb823a5764b6921c90a95d",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/pSO4_0.1101.0": {
+    "bytes": 179787,
+    "group": "matrix",
+    "range": [
+      22834712528,
+      22834892314
+    ],
+    "sha256": "9430004e754edad1cd69c21e89edf3d16db85f1a4ebf58fa3ab18944b03c4c6f",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/pSO4_0.1150.0": {
+    "bytes": 214319,
+    "group": "matrix",
+    "range": [
+      22845232744,
+      22845447062
+    ],
+    "sha256": "ca8fae9db60d4dadf89f4eaf754b80bc5274b4232eee520f46fedb280b015cbe",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/pSO4_0.2620.0": {
+    "bytes": 202130,
+    "group": "matrix",
+    "range": [
+      23168348216,
+      23168550345
+    ],
+    "sha256": "5fde560a71547b527506a7003be02a94ab42127af8354f75f0feed7573b500e6",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/pSO4_0.4715.0": {
+    "bytes": 190933,
+    "group": "matrix",
+    "range": [
+      23596530529,
+      23596721461
+    ],
+    "sha256": "d832bb2a9c7dc94fec38fde2cb6c57d272255575bc3eb4587aaaa8eb66e5c64d",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/pSO4_0.4765.0": {
+    "bytes": 190898,
+    "group": "matrix",
+    "range": [
+      23606503810,
+      23606694707
+    ],
+    "sha256": "8bc7743f0e4fcf8ef856bb0ef088663f3bda018cba663e51b29a7d0818abc571",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/pSO4_0.5241.0": {
+    "bytes": 196036,
+    "group": "matrix",
+    "range": [
+      23704418923,
+      23704614958
+    ],
+    "sha256": "d3868433a1cc14d19856d83bebb066cee29cbd6ad67e36af369e892bd66a2673",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/pSO4_0.7859.0": {
+    "bytes": 197480,
+    "group": "matrix",
+    "range": [
+      24242671264,
+      24242868743
+    ],
+    "sha256": "7815ee64a0a6c7d510c39aea524a138e96bbff0a40b451064bccdd3e172267d6",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/pSO4_0.9434.0": {
+    "bytes": 184072,
+    "group": "matrix",
+    "range": [
+      24566320000,
+      24566504071
+    ],
+    "sha256": "616b2797557cfa7d0d7e3924e4d12a948a8aaed75bbadba026204fb403d0a9aa",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/pSO4_1.0.0": {
+    "bytes": 98539,
+    "group": "matrix",
+    "range": [
+      24682467577,
+      24682566115
+    ],
+    "sha256": "fbdb3303f7fee27455fdb493d27d0f33f49bffbb8fa431e22eb988ffd9d85610",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/pSO4_1.10482.0": {
+    "bytes": 223,
+    "group": "matrix",
+    "range": [
+      24758935793,
+      24758936015
+    ],
+    "sha256": "992e3c8ed7288026e0ba1b8baf047c15a67c507900fd9cfb7d537ec73e75702a",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/pSO4_1.1101.0": {
+    "bytes": 168033,
+    "group": "matrix",
+    "range": [
+      24770051498,
+      24770219530
+    ],
+    "sha256": "172ba2b00ef02ff415aaf46125950a6ee41d5a933f8117a80749f8e083e9ed71",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/pSO4_1.2620.0": {
+    "bytes": 201355,
+    "group": "matrix",
+    "range": [
+      25097158131,
+      25097359485
+    ],
+    "sha256": "0183949799522e6371234201182473e5b7392701b7208267c9cb7987e67fadbf",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/pSO4_1.5241.0": {
+    "bytes": 194848,
+    "group": "matrix",
+    "range": [
+      25633522944,
+      25633717791
+    ],
+    "sha256": "6cf017fa7b422f56b94b5b85a374dbe8a5817c4da673d7adabadc66cc6a3645f",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/pSO4_1.7859.0": {
+    "bytes": 194308,
+    "group": "matrix",
+    "range": [
+      26169170664,
+      26169364971
+    ],
+    "sha256": "54dfc6e56b8f01eb9e9208617b7d7c5748af9163081863fb3703103274178d20",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/pSO4_1.9434.0": {
+    "bytes": 179940,
+    "group": "matrix",
+    "range": [
+      26491284108,
+      26491464047
+    ],
+    "sha256": "9405e498f5ecc21357c9e8d1ef96eabf6b8d54f67f2f3898a22e18ac589d3ec0",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/pSO4_2.0.0": {
+    "bytes": 98277,
+    "group": "matrix",
+    "range": [
+      26605250133,
+      26605348409
+    ],
+    "sha256": "3d614cc3df196f02249af24dea3586779f23724113922306b07581bcf67eed2d",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/pSO4_2.10482.0": {
+    "bytes": 223,
+    "group": "matrix",
+    "range": [
+      26676081989,
+      26676082211
+    ],
+    "sha256": "3f564011df9c5e6b79bcfeb58bd93892c32108a5e983625679f8976d1e39bfac",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/pSO4_2.1101.0": {
+    "bytes": 165014,
+    "group": "matrix",
+    "range": [
+      26686592248,
+      26686757261
+    ],
+    "sha256": "2d73c2967bcd089ceba03d0f3b10cf7996489b8e2dabe3f0cb0606807b3dbe76",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/pSO4_2.2620.0": {
+    "bytes": 194380,
+    "group": "matrix",
+    "range": [
+      26993617341,
+      26993811720
+    ],
+    "sha256": "2aa5ed77acca4e2c000f625b88c26026e3231808548719bc8af90351e7e817d1",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/pSO4_2.5241.0": {
+    "bytes": 182761,
+    "group": "matrix",
+    "range": [
+      27509991545,
+      27510174305
+    ],
+    "sha256": "27f6edc0c23dc1914d6d7874864a62b844f9fea0898c538e47c2994286f3dbcf",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/pSO4_2.7859.0": {
+    "bytes": 181058,
+    "group": "matrix",
+    "range": [
+      28015035185,
+      28015216242
+    ],
+    "sha256": "6a303087667c741f817596c36b29f2f8813732986defe8102c011d5f7cb38ba5",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "chunks/pSO4_2.9434.0": {
+    "bytes": 166642,
+    "group": "matrix",
+    "range": [
+      28311394530,
+      28311561171
+    ],
+    "sha256": "9bb4dd75ea696a6ed182c8b4dc6437de863e60588ed56df62098357031e1f9cc",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "grid11403544851": {
+    "bytes": 10131799,
+    "group": "budget",
+    "range": [
+      11403544851,
+      11413676649
+    ],
+    "sha256": "8047f44e97de7361a1ca7211b20c16d9b9d671393254ca3131dceaa1ea5266f3",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "grid14384179": {
+    "bytes": 8194969,
+    "group": "budget",
+    "range": [
+      14384179,
+      22579147
+    ],
+    "sha256": "537ad9965a88590624aa727d786bc959cb167cc9bbe9ab4792a55a8888886bba",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "grid22914986": {
+    "bytes": 13400331,
+    "group": "budget",
+    "range": [
+      22914986,
+      36315316
+    ],
+    "sha256": "c2ab2aa9e1e98ca6f6f83a62d63640fc6b369c4bfe563f31291a5296938cc81e",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "grid5716530429": {
+    "bytes": 6034781,
+    "group": "budget",
+    "range": [
+      5716530429,
+      5722565209
+    ],
+    "sha256": "e2abccba6134253b43fea767e2c19aacbeadb9a72ed6e868d6dc0a0ce2cfb41b",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "m.zip": {
+    "bytes": 12934052,
+    "group": "matrix",
+    "sha256": "33899e925a5663a3a20246fd685ad1552c2fe278831f08245e77733c33f3a2a2",
+    "url": "https://zenodo.org/records/24700161/files/marginal_values_updated_110819.zip?download=1"
+  },
+  "original.zip": {
+    "bytes": 12704815,
+    "group": "matrix",
+    "sha256": "1619e9af9f1e35af2f406f1a0cf005b5ede2489539ec8f337e9b85f02bc0824a",
+    "url": "https://zenodo.org/records/2589760/files/marginal_values.zip?download=1"
+  },
+  "pmc6500143.zip": {
+    "bytes": 1878925,
+    "group": "valuation",
+    "members": {
+      "pnas.1816102116.sapp.pdf": "209076da44f53196505e016a784a416ec22ac01228f95788d12814cb9c9bf55b"
+    },
+    "sha256": "de197461a926a4ae54573ea5f5f27ab08607d01c7002462a01b211e9180ceb7a",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6500143/supplementaryFiles"
+  },
+  "probe/PrimaryPM25L0.slice": {
+    "bytes": 1048576,
+    "group": "slices",
+    "range": [
+      0,
+      1048575
+    ],
+    "sha256": "a549dce0e20ba72358e2a471b2e1b866cd25c46b37a9666e240642266266c072",
+    "url": "https://zenodo.org/records/12571935/files/PrimaryPM25L0.nc.zip?download=1"
+  },
+  "probe/PrimaryPM25L1.slice": {
+    "bytes": 1048576,
+    "group": "slices",
+    "range": [
+      0,
+      1048575
+    ],
+    "sha256": "db453122b5977ac9c3ea9404d4ac368151b5e47877a3ed8b3bda3c733526854d",
+    "url": "https://zenodo.org/records/12571935/files/PrimaryPM25L1.nc.zip?download=1"
+  },
+  "probe/PrimaryPM25L2.slice": {
+    "bytes": 1048576,
+    "group": "slices",
+    "range": [
+      0,
+      1048575
+    ],
+    "sha256": "3207eeb05bf08fef7bc0a381e4282d4d71c56f79ab756a653d4c9c92a8f49c55",
+    "url": "https://zenodo.org/records/12571935/files/PrimaryPM25L2.nc.zip?download=1"
+  },
+  "probe/PrimaryPM25_0.0.0": {
+    "bytes": 97735,
+    "group": "matrix",
+    "range": [
+      36316046,
+      36413780
+    ],
+    "sha256": "f457aad280394f179aeea0877e2ae2a43f91137c8df2fff0671f79a896552418",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "probe/PrimaryPM25_0.10482.0": {
+    "bytes": 199,
+    "group": "matrix",
+    "range": [
+      113159778,
+      113159976
+    ],
+    "sha256": "5fd34f41b6ad5e94542fc81766d66e613d684bfedec89a63c99320601d525562",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "probe/PrimaryPM25_0.1101.0": {
+    "bytes": 178567,
+    "group": "matrix",
+    "range": [
+      124360095,
+      124538661
+    ],
+    "sha256": "82a59fc8a0f660fc4dbe73d529f26108fba14e0752c57392e9300a2019b96ba1",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "probe/PrimaryPM25_0.2620.0": {
+    "bytes": 202599,
+    "group": "matrix",
+    "range": [
+      459342951,
+      459545549
+    ],
+    "sha256": "aca857c7218fa735f551435bb853cb396d91c221f4c8fa24e05ce80577aaca3f",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "probe/PrimaryPM25_0.5241.0": {
+    "bytes": 197580,
+    "group": "matrix",
+    "range": [
+      997286749,
+      997484328
+    ],
+    "sha256": "c865c2af895554d89ebc7a7465daf13322e5528bed98ccff32bbf2b3347f39ce",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "probe/PrimaryPM25_0.7859.0": {
+    "bytes": 197695,
+    "group": "matrix",
+    "range": [
+      1537110488,
+      1537308182
+    ],
+    "sha256": "95b8fc754bc1beb783105fa5ecedb2b3bcfeea256a015f8dbf0057d97ee7cb82",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "probe/PrimaryPM25_0.9434.0": {
+    "bytes": 185425,
+    "group": "matrix",
+    "range": [
+      1862152801,
+      1862338225
+    ],
+    "sha256": "f173686d0bfd2002026a7e3b177509d51895db2858e7eb9e41d8d37566fbfba6",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "probe/PrimaryPM25_1.0.0": {
+    "bytes": 99177,
+    "group": "matrix",
+    "range": [
+      1978710482,
+      1978809658
+    ],
+    "sha256": "55b14e399a5e21d22f13b9db98c9842cf8c07d4483e8ae267ff4f688f5bfe8c6",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "probe/PrimaryPM25_1.10482.0": {
+    "bytes": 199,
+    "group": "matrix",
+    "range": [
+      2055439655,
+      2055439853
+    ],
+    "sha256": "5c6138d22d82825ea5036c566b2cc4dd5f4285137a0fce41cd6957f69e6c814c",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "probe/PrimaryPM25_1.1101.0": {
+    "bytes": 168684,
+    "group": "matrix",
+    "range": [
+      2066572172,
+      2066740855
+    ],
+    "sha256": "a74dfc4c79aa4907c2b2d6d8e3f7c6d8c437a202bc954043d4247c609fe5c3c8",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "probe/PrimaryPM25_1.2620.0": {
+    "bytes": 202455,
+    "group": "matrix",
+    "range": [
+      2394529155,
+      2394731609
+    ],
+    "sha256": "1bf960ff19b09a9469e9a126b59d51243ea7aa8f6f4fd7317e0e77f1b77c7359",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "probe/PrimaryPM25_1.5241.0": {
+    "bytes": 195949,
+    "group": "matrix",
+    "range": [
+      2931573557,
+      2931769505
+    ],
+    "sha256": "6a8dbbbff088575a241cb6445a67837b25b890dc55ce62b99819cbe8554c2f6d",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "probe/PrimaryPM25_1.7859.0": {
+    "bytes": 194982,
+    "group": "matrix",
+    "range": [
+      3468417826,
+      3468612807
+    ],
+    "sha256": "b373460dd9f805dba74905e47e5f69897b08ed358977a8323efdd2ecf51083ce",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "probe/PrimaryPM25_1.9434.0": {
+    "bytes": 180705,
+    "group": "matrix",
+    "range": [
+      3791445956,
+      3791626660
+    ],
+    "sha256": "b88173a302c77f074ed9f20fca58df3920b662c3fa5a1837910c9d912c5be00e",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "probe/PrimaryPM25_2.0.0": {
+    "bytes": 99309,
+    "group": "matrix",
+    "range": [
+      3905732466,
+      3905831774
+    ],
+    "sha256": "9d5b5682800ea767699656c17b1372e42441bb39802027efe2d6a07ab6b43c14",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "probe/PrimaryPM25_2.10482.0": {
+    "bytes": 199,
+    "group": "matrix",
+    "range": [
+      3976792970,
+      3976793168
+    ],
+    "sha256": "f5dd95e2b6255e508ad445e85042f5d3286704e491f26cb61ca0c3c4e9e2e85c",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "probe/PrimaryPM25_2.1101.0": {
+    "bytes": 164833,
+    "group": "matrix",
+    "range": [
+      3987320294,
+      3987485126
+    ],
+    "sha256": "aea86754587c6940cbceae963a997acb1d8fa842323342f669aa7f3eb760d4ac",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "probe/PrimaryPM25_2.2620.0": {
+    "bytes": 195773,
+    "group": "matrix",
+    "range": [
+      4295138604,
+      4295334376
+    ],
+    "sha256": "0ab272db7719be010f644d3e21ad7193f5c470c374825b1a3519db669c6cfe30",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "probe/PrimaryPM25_2.5241.0": {
+    "bytes": 183289,
+    "group": "matrix",
+    "range": [
+      4812258442,
+      4812441730
+    ],
+    "sha256": "ab2d84769da5366d1b9e2fb25ced4b61930c26b78114686b51e30e5f12d18e45",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "probe/PrimaryPM25_2.7859.0": {
+    "bytes": 181139,
+    "group": "matrix",
+    "range": [
+      5318116905,
+      5318298043
+    ],
+    "sha256": "ba7fe9e203e24f7268988e79a0296676fd5b577d0967ce5479a0627f2170cc3a",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "probe/PrimaryPM25_2.9434.0": {
+    "bytes": 166795,
+    "group": "matrix",
+    "range": [
+      5615054669,
+      5615221463
+    ],
+    "sha256": "5af4b960bd23dc0115087df92efd4f05142cf4574a4ddd8f7dc1093b466c8296",
+    "url": "https://zenodo.org/records/24700161/files/isrm_v1.2.2.zarr.zip?download=1"
+  },
+  "probe/pSO4L0.slice": {
+    "bytes": 1048576,
+    "group": "slices",
+    "range": [
+      0,
+      1048575
+    ],
+    "sha256": "5074640cd28a4d302d240ff852fccf799a6420fb4a8cb3b70f2c35324a3d2e9d",
+    "url": "https://zenodo.org/records/12571935/files/pSO4L0.nc.zip?download=1"
+  },
+  "probe/pSO4L1.slice": {
+    "bytes": 1048576,
+    "group": "slices",
+    "range": [
+      0,
+      1048575
+    ],
+    "sha256": "d9f2fe67cfbc0674dbec92031b15cb24c5af1c091d9c34a34fc57344429dca8a",
+    "url": "https://zenodo.org/records/12571935/files/pSO4L1.nc.zip?download=1"
+  },
+  "probe/pSO4L2.slice": {
+    "bytes": 1048576,
+    "group": "slices",
+    "range": [
+      0,
+      1048575
+    ],
+    "sha256": "02124ca6da881b597f5bdf192cf1fe6910608ba50c8417ca43a244a2ca937ae9",
+    "url": "https://zenodo.org/records/12571935/files/pSO4L2.nc.zip?download=1"
+  },
+  "scenarios/2025ef_ghg-1S_point_12US2.dbf.gz": {
+    "bytes": 8989384,
+    "group": "epa",
+    "sha256": "80b03feb06124546aeddfb5d6f43f5458ed1e4c00b0054ce52d919caf9bf62d5",
+    "url": "https://raw.githubusercontent.com/epa-kpc/RFMEVAL/48ddf0ec2222d961a7155c7edea3745870e36b5b/inputs/inmap/2025ef_ghg-1S/2025ef_ghg-1S_point_12US2.dbf.gz"
+  },
+  "scenarios/2025ef_ghg-1S_point_12US2.shp": {
+    "bytes": 8950020,
+    "group": "epa",
+    "sha256": "1f0e5f79ad5558d3c39dd59b608cbf72a99316420d94454ade948d92377ce522",
+    "url": "https://raw.githubusercontent.com/epa-kpc/RFMEVAL/48ddf0ec2222d961a7155c7edea3745870e36b5b/inputs/inmap/2025ef_ghg-1S/2025ef_ghg-1S_point_12US2.shp"
+  },
+  "scenarios/2025ef_point_12US2.dbf.gz": {
+    "bytes": 9003866,
+    "group": "epa",
+    "sha256": "5150ee0204f445b2b59a5f5a7d9d5fcd7c2685c3ea95534e1dcf1ed490a71d18",
+    "url": "https://raw.githubusercontent.com/epa-kpc/RFMEVAL/48ddf0ec2222d961a7155c7edea3745870e36b5b/inputs/inmap/2025ef/2025ef_point_12US2.dbf.gz"
+  },
+  "scenarios/2025ef_point_12US2.shp": {
+    "bytes": 8956348,
+    "group": "epa",
+    "sha256": "64ea2ea160b78371186a49b4a69ed9122fe3f3096f6db9a35be36f25049bcb4c",
+    "url": "https://raw.githubusercontent.com/epa-kpc/RFMEVAL/48ddf0ec2222d961a7155c7edea3745870e36b5b/inputs/inmap/2025ef/2025ef_point_12US2.shp"
+  },
+  "scenarios/2030rg_ctl_anthro_12US2.dbf.gz": {
+    "bytes": 3784989,
+    "group": "epa",
+    "sha256": "2a4b895efd21dff43644199ca38c22307f0cc90d89a3484a413b73bfa507638f",
+    "url": "https://raw.githubusercontent.com/epa-kpc/RFMEVAL/48ddf0ec2222d961a7155c7edea3745870e36b5b/inputs/inmap/2030rg_ctl/2030rg_ctl_anthro_12US2.dbf.gz"
+  },
+  "scenarios/2030rg_ref_anthro_12US2.dbf.gz": {
+    "bytes": 3782746,
+    "group": "epa",
+    "sha256": "1070aca61adc3396ba97a3a6662bc603569ebe892a40ce019879519bd72bc43b",
+    "url": "https://raw.githubusercontent.com/epa-kpc/RFMEVAL/48ddf0ec2222d961a7155c7edea3745870e36b5b/inputs/inmap/2030rg_ref/2030rg_ref_anthro_12US2.dbf.gz"
+  },
+  "scenarios/2030rg_ref_anthro_12US2.shp": {
+    "bytes": 13248676,
+    "group": "epa",
+    "sha256": "ed01ad6134113f606441b05cf18e8772af7ad826b05478d4e64f9c41367d792c",
+    "url": "https://raw.githubusercontent.com/epa-kpc/RFMEVAL/48ddf0ec2222d961a7155c7edea3745870e36b5b/inputs/inmap/2030rg_ref/2030rg_ref_anthro_12US2.shp"
+  },
+  "scenarios/air.part": {
+    "bytes": 2500000,
+    "group": "wrf",
+    "range": [
+      835344768,
+      837844767
+    ],
+    "sha256": "6767d45dbf3f2c76b74a9dadc6671f56985a32ebaa965a819ac51d1f7a088ca8",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/air837844768.chunk": {
+    "bytes": 12000000,
+    "group": "wrf",
+    "range": [
+      837844768,
+      849844767
+    ],
+    "sha256": "ac5739f2525ddb2ac7deeed0816f7e411d56b84f88456334c6ddfa22d7f9c089",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/air849844768.chunk": {
+    "bytes": 12000000,
+    "group": "wrf",
+    "range": [
+      849844768,
+      861844767
+    ],
+    "sha256": "5eea30bf58b4aa5ed44a8e234c91e24815bb794e8641379aa6a75ece9e40b588",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/air861844768.chunk": {
+    "bytes": 12000000,
+    "group": "wrf",
+    "range": [
+      861844768,
+      873844767
+    ],
+    "sha256": "2c7dd1826c8ee34b7c92d0290f05c6c5bba73ee8801379364ee008053b4e7bd2",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/air873844768.chunk": {
+    "bytes": 12000000,
+    "group": "wrf",
+    "range": [
+      873844768,
+      885844767
+    ],
+    "sha256": "28e0e62fcdd2ec35a92b210e0d7c0060f4ef7cd32420ee445c67ae6d5447450a",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/air885844768.chunk": {
+    "bytes": 12000000,
+    "group": "wrf",
+    "range": [
+      885844768,
+      897844767
+    ],
+    "sha256": "9a9a83f697ecf0e692269c57b4b0c0ea87740a34f9198b29377d8eb30f57af67",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/air897844768.chunk": {
+    "bytes": 12000000,
+    "group": "wrf",
+    "range": [
+      897844768,
+      909844767
+    ],
+    "sha256": "ea2f908203ee004123eae0e37ff38ea8150fee05761e8621c74dc61462780cb9",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/air909844768.chunk": {
+    "bytes": 12000000,
+    "group": "wrf",
+    "range": [
+      909844768,
+      921844767
+    ],
+    "sha256": "9445f21cf5178f145b8bbd67b4430ed42281f1f50c060d029ab2252ee49ca07f",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/air921844768.chunk": {
+    "bytes": 12000000,
+    "group": "wrf",
+    "range": [
+      921844768,
+      933844767
+    ],
+    "sha256": "37e469834b4b9a39d60630719882351e7b8df2fbd3c85da13f78ec543d60b4e9",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/air933844768.chunk": {
+    "bytes": 12000000,
+    "group": "wrf",
+    "range": [
+      933844768,
+      945844767
+    ],
+    "sha256": "81495895398d428973515c02aeef1dd61c805f1f23740d14eba41c2f9f13042c",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/air945844768.chunk": {
+    "bytes": 12000000,
+    "group": "wrf",
+    "range": [
+      945844768,
+      957844767
+    ],
+    "sha256": "f0da79112a56911de1f17b87d1d54263fc03dd1ad8401eff8419b50b1c91c3d2",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/air957844768.chunk": {
+    "bytes": 12000000,
+    "group": "wrf",
+    "range": [
+      957844768,
+      969844767
+    ],
+    "sha256": "ba08ccdbb96967044d07da4d17b703539284ea2a24cae04078aba8eac7ac49ca",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/air969844768.chunk": {
+    "bytes": 12000000,
+    "group": "wrf",
+    "range": [
+      969844768,
+      981844767
+    ],
+    "sha256": "8f2998c252c066d1478918788abd13ca793c3c8b7c4a5db215509b31ee9913ef",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/avgEV.Results.ElectricVehicle.elevated.dbf.part": {
+    "bytes": 7720722,
+    "group": "wrf",
+    "range": [
+      2277054244,
+      2284774965
+    ],
+    "sha256": "4e9d3343e7b4f63e153436b9fb0801f3eabda022876fd5fdde85c92dddde0397",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/avgEV.Results.ElectricVehicle.groundlevel.dbf.part": {
+    "bytes": 9309757,
+    "group": "wrf",
+    "range": [
+      2139753382,
+      2149063138
+    ],
+    "sha256": "af91517639bde43f6c62668e99b6a5d35b23c1fdaca93814440c8d5d3081c13f",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/avgEV.ncf.part": {
+    "bytes": 11573210,
+    "group": "wrf",
+    "range": [
+      1974779641,
+      1986352850
+    ],
+    "sha256": "45d0ec3d5425f00cfe30f2fefb6f2009ff308b832237d63ba96da5602c9e807d",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/battery.VehicleCycle.EVbatteryLiIonPerMile.elevated.dbf.part": {
+    "bytes": 7676586,
+    "group": "wrf",
+    "range": [
+      2265789314,
+      2273465899
+    ],
+    "sha256": "ff6c2631e9afd8531071fa213c11b9a77a8a8e2f7e84625b757b9dc43a53221b",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/battery.VehicleCycle.EVbatteryLiIonPerMile.groundlevel.dbf.part": {
+    "bytes": 8274935,
+    "group": "wrf",
+    "range": [
+      2127890091,
+      2136165025
+    ],
+    "sha256": "1d1f6e69930b884622f559264f7bcd72e2a76159292f728869e5ca6c6729e7cc",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/battery.ncf.part": {
+    "bytes": 11665154,
+    "group": "wrf",
+    "range": [
+      1963114573,
+      1974779726
+    ],
+    "sha256": "5a80608b1ffa5281cb8a1b356f00884f043754e6f563c07cccb7633098855e97",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/cng.Results.CNGVehicle.elevated.dbf.part": {
+    "bytes": 7674096,
+    "group": "wrf",
+    "range": [
+      2254526855,
+      2262200950
+    ],
+    "sha256": "96887407e5e21b089f901f4a4d26f9439575bb9c8185a18783ac7ae42ea2c5e1",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/cng.Results.CNGVehicle.groundlevel.dbf.part": {
+    "bytes": 10973253,
+    "group": "wrf",
+    "range": [
+      2116916486,
+      2127889738
+    ],
+    "sha256": "2a6a5c533f313bf96f100c31edf1d24699287a42ab43be06953089a3e120f047",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/cng.ncf.part": {
+    "bytes": 11433844,
+    "group": "wrf",
+    "range": [
+      1951680819,
+      1963114662
+    ],
+    "sha256": "8c46a7f4f17c772992efdd3b6bcea57de793a8498cbb8134c4c084a9c9c8f242",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/coalEV.Results.ElectricVehicle.elevated.dbf.part": {
+    "bytes": 7649317,
+    "group": "wrf",
+    "range": [
+      2243289227,
+      2250938543
+    ],
+    "sha256": "de1d546fe00acc94904a99b934cd76f3a699d97e3688c6c78b7ac94efb64079d",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/coalEV.Results.ElectricVehicle.groundlevel.dbf.part": {
+    "bytes": 9138892,
+    "group": "wrf",
+    "range": [
+      2100601248,
+      2109740139
+    ],
+    "sha256": "04682b6d797bc2b55d16f735e3c0971e96ae2ef5bb866f948143b61acdbe4763",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/coalEV.ncf.part": {
+    "bytes": 11576045,
+    "group": "wrf",
+    "range": [
+      1940104861,
+      1951680905
+    ],
+    "sha256": "c504e1176e9426208c4f0641337a1ae26b8eb6e4ae9812048a3372afb1313e57",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/cornEtoh.Results.LowLevelEtOHBlendVehicle.elevated.dbf.part": {
+    "bytes": 8498566,
+    "group": "wrf",
+    "range": [
+      2231202315,
+      2239700880
+    ],
+    "sha256": "a2812ed6ecd234ce77624b2c618c110caad431b0d083ce0783ef378dc749ee9b",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/cornEtoh.Results.LowLevelEtOHBlendVehicle.groundlevel.dbf.part": {
+    "bytes": 11311776,
+    "group": "wrf",
+    "range": [
+      2085701114,
+      2097012889
+    ],
+    "sha256": "c1bdf42e159ea2db9c18857ccc7fed75131f3f27860b805b76cd32e3b046b74f",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/cornEtoh.ncf.part": {
+    "bytes": 11448581,
+    "group": "wrf",
+    "range": [
+      1928656365,
+      1940104945
+    ],
+    "sha256": "62762001442b1b0f45d20afd90b066d6562334ade6a29c24746057c5f8c06a93",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/diesel.Results.BaselineDieselVehicle.elevated.dbf.part": {
+    "bytes": 7660390,
+    "group": "wrf",
+    "range": [
+      2219953551,
+      2227613940
+    ],
+    "sha256": "36f951460da3052daed62f8a41808aa9d7ec54dbbbec28b21a5abdedcf867507",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/diesel.Results.BaselineDieselVehicle.groundlevel.dbf.part": {
+    "bytes": 10827840,
+    "group": "wrf",
+    "range": [
+      2071284888,
+      2082112727
+    ],
+    "sha256": "4d223f446ebe9b1eecefc0feb746fcf1beb448d8557324440f11b92518e24c09",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/diesel.ncf.part": {
+    "bytes": 11423107,
+    "group": "wrf",
+    "range": [
+      1917233345,
+      1928656451
+    ],
+    "sha256": "9e8298c08804246e2093d34f24f463774d395d698b7cd4b467eb68c6408a34aa",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/gasoline.Results.BaselineGasolineVehicle.elevated.dbf.part": {
+    "bytes": 7662077,
+    "group": "wrf",
+    "range": [
+      2208703111,
+      2216365187
+    ],
+    "sha256": "03add71cc497e6591aba05808586072637412a271e160a744039fb5244a38255",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/gasoline.Results.BaselineGasolineVehicle.groundlevel.dbf.part": {
+    "bytes": 11017304,
+    "group": "wrf",
+    "range": [
+      2056679209,
+      2067696512
+    ],
+    "sha256": "128cd0f7b97dd082a88a3b2a190543133f58fdc306a4769a69cb7c60493c3732",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/gasoline.ncf.part": {
+    "bytes": 11406668,
+    "group": "wrf",
+    "range": [
+      1905826762,
+      1917233429
+    ],
+    "sha256": "b2b081d65c790de6d3d44a3a76d30762c9d055bf39da49ee5d14c03ac24d44c1",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/hev.Results.BaselineHEV.elevated.dbf.part": {
+    "bytes": 7661389,
+    "group": "wrf",
+    "range": [
+      2197453364,
+      2205114752
+    ],
+    "sha256": "d4ad647f8a26ebddacee6d95937c5973dce49bb94c291ec9cc5fcc7964c30a6a",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/hev.Results.BaselineHEV.groundlevel.dbf.part": {
+    "bytes": 10919687,
+    "group": "wrf",
+    "range": [
+      2042171152,
+      2053090838
+    ],
+    "sha256": "57c34588af53416af3e4952d20cf1922fc2671cc93ce4897d42f29ff3d85e93d",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/hev.ncf.part": {
+    "bytes": 11429091,
+    "group": "wrf",
+    "range": [
+      1894397761,
+      1905826851
+    ],
+    "sha256": "3b0859e81f482396d0cd0143dc0e6736d0d0d04dfc062cd95c55736222c6e865",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/ngEV.Results.ElectricVehicle.elevated.dbf.part": {
+    "bytes": 7687662,
+    "group": "wrf",
+    "range": [
+      2186177390,
+      2193865051
+    ],
+    "sha256": "41374e388903c1028cb957b02a5a8a961054e1603f141ff8f88de11b983af862",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/ngEV.Results.ElectricVehicle.groundlevel.dbf.part": {
+    "bytes": 8915426,
+    "group": "wrf",
+    "range": [
+      2029667402,
+      2038582827
+    ],
+    "sha256": "a7c5ba98ac223c15c5ab7746634d425711a1d4220853d2ebea7dde668da88002",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/ngEV.ncf.part": {
+    "bytes": 11565370,
+    "group": "wrf",
+    "range": [
+      1882832480,
+      1894397849
+    ],
+    "sha256": "4121c00fdb7a0d43053923bddb5d30e2e56346de6f8fdde60fd2798d315c9652",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/stoverEV.Results.ElectricVehicle.elevated.dbf.part": {
+    "bytes": 7756265,
+    "group": "wrf",
+    "range": [
+      2163417924,
+      2171174188
+    ],
+    "sha256": "ccd03bccae26a5044995b9ba5c014cd6854125ad3be123a94428773afdfea9ab",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/stoverEV.Results.ElectricVehicle.groundlevel.dbf.part": {
+    "bytes": 9777125,
+    "group": "wrf",
+    "range": [
+      2001475941,
+      2011253065
+    ],
+    "sha256": "11be3a74e31c2161141b2fac87629b342a0619c3a69d1634750843b318fae7f8",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/stoverEV.ncf.part": {
+    "bytes": 11616812,
+    "group": "wrf",
+    "range": [
+      1859713807,
+      1871330618
+    ],
+    "sha256": "f0ee009f3db62cdee80c8e6c2673b7c7887480af48e1024344e8e7569789b518",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/stoverEtoh.Results.LowLevelEtOHBlendVehicle.elevated.dbf.part": {
+    "bytes": 7826483,
+    "group": "wrf",
+    "range": [
+      2174762565,
+      2182589047
+    ],
+    "sha256": "00c1089659e7c18cb3f8a5e6b4ef509cd7686f83458440a8bc33949465556647",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/stoverEtoh.Results.LowLevelEtOHBlendVehicle.groundlevel.dbf.part": {
+    "bytes": 11237594,
+    "group": "wrf",
+    "range": [
+      2014841454,
+      2026079047
+    ],
+    "sha256": "ea1e9343eb4248883a2514b775df462f3a330c3f59cc31d3b1cfb5a79cde838d",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/stoverEtoh.ncf.part": {
+    "bytes": 11502029,
+    "group": "wrf",
+    "range": [
+      1871330534,
+      1882832562
+    ],
+    "sha256": "1dd1b0fa1092384c5c22ad850e3a4555eb6c6e0e1e905e9b79450294039d26f9",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/windEV.Results.ElectricVehicle.elevated.dbf.part": {
+    "bytes": 7178107,
+    "group": "wrf",
+    "range": [
+      2152651476,
+      2159829582
+    ],
+    "sha256": "6b5a6319f3ee78f53daaa7086ad2307c6e445fc4254407387563789f7521fe0d",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/windEV.Results.ElectricVehicle.groundlevel.dbf.part": {
+    "bytes": 7946324,
+    "group": "wrf",
+    "range": [
+      1989941264,
+      1997887587
+    ],
+    "sha256": "0bff59f82d6fb8a7e11296b7eeb96a26694b281a6e11f25058832e010f6f681e",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/windEV.Results.ElectricVehicle.groundlevel.prj.part": {
+    "bytes": 460,
+    "group": "wrf",
+    "range": [
+      1989940860,
+      1989941319
+    ],
+    "sha256": "a89a627539736c8d4f71e111c3f6f98dbc8448856dbcb9f6805a06ba0b6ea115",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/windEV.Results.ElectricVehicle.groundlevel.shp.part": {
+    "bytes": 3123820,
+    "group": "wrf",
+    "range": [
+      1986817096,
+      1989940915
+    ],
+    "sha256": "bc5cd62ccbda2fe00d9d1e79a40fce6bfbe725d6995bc3f6b2b18de44b53b1b5",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/windEV.ncf.part": {
+    "bytes": 11596475,
+    "group": "wrf",
+    "range": [
+      1848117419,
+      1859713893
+    ],
+    "sha256": "8fefe1f5c58e05bd9a371363c7b0e5eefa7a9134a06e42d1b3fec766dc33f2d5",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "scenarios/wrftail": {
+    "bytes": 300000,
+    "group": "wrf",
+    "range": [
+      2284498178,
+      2284798177
+    ],
+    "sha256": "ec398eaeb52f57cb65c81767783e8e8aeb27164eca897219a32925aecc6e3b96",
+    "url": "https://zenodo.org/records/166811/files/evaldata_v1.2.1.zip?download=1"
+  },
+  "tutorial.html": {
+    "bytes": 60812,
+    "group": "tutorial",
+    "sha256": "516d451191947aee98a1d3f1f2946aa088d24dd471d58e53e77f3b7889370442",
+    "url": "https://inmap.run/blog/2022/12/15/tutorial/"
+  },
+  "us_sup.zip": {
+    "bytes": 14124255,
+    "group": "equity",
+    "members": {
+      "sciadv.aed7425_sm.pdf": "11a98603a98873667dde07498cd0632f710d045d19002e0f136f773a78ff5040"
+    },
+    "sha256": "f56203205d17bac42e6e5bea503b4f688c58f0d8bc5a995a5e8f77038c5ed0af",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC13251869/supplementaryFiles"
+  },
+  "uses/es4c12920_si_001.pdf": {
+    "bytes": 917147,
+    "group": "refinery",
+    "sha256": "53b8216e13207fe29124e9aeed67f1917ef781e64c732cae81bc47bc73f7b1d8",
+    "url": "https://ndownloader.figshare.com/files/57488861"
+  },
+  "uses/good25.pdf": {
+    "bytes": 2105294,
+    "group": "cost",
+    "sha256": "1c6c6cc02f8ea96615b0cb238857ae78609badd21a17b89b4abc60c065a4d860",
+    "url": "https://depts.washington.edu/airqual/Marshall_191.pdf"
+  },
+  "uses/traffic.zip": {
+    "bytes": 16982203,
+    "group": "traffic",
+    "members": {
+      "pnas.2107402118.sd01.csv": "604e60d443492ff56966f4c3dd700ed82c6889ba221ff41c0c4ed0f51ee09aeb",
+      "pnas.2107402118.sd03.csv": "f9fa21ee5d637bb6e87ec4a530465fe4c0bc372a52d8cf1acf493a3bd0ca7b21",
+      "pnas.2107402118.sd04.csv": "a07b6bb2e4992280a673ce6d4717b32cb7772ee72691e4b8a9b1dbdbcce7cffd"
+    },
+    "sha256": "f8d60038a45600a1a8464e7816f0c94f315b22163524e1f2d7a7e7bea801b1d2",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8713776/supplementaryFiles"
+  },
+  "v1.2.1/run.go": {
+    "bytes": 11074,
+    "group": "model",
+    "sha256": "962ca93055dd766ff5c6e5c4c37c52d05399da1fed1a42e9b9e5724aab8f2e71",
+    "url": "https://raw.githubusercontent.com/spatialmodel/inmap/v1.2.1/run.go"
+  },
+  "v1.7.2/preproc.go": {
+    "bytes": 42325,
+    "group": "model",
+    "sha256": "23c723811117d45c218d099b6498dc81aa5aa160b986b7786c04cf94f16415b8",
+    "url": "https://raw.githubusercontent.com/spatialmodel/inmap/v1.7.2/preproc.go"
+  },
+  "v1.7.2/science/chem/simplechem/chem.go": {
+    "bytes": 8095,
+    "group": "model",
+    "sha256": "6823804a16492e026c8830317c0333cec6875bd0e2a2af824464d34c634e5c68",
+    "url": "https://raw.githubusercontent.com/spatialmodel/inmap/v1.7.2/science/chem/simplechem/chem.go"
+  },
+  "v1.8.0/preproc.go": {
+    "bytes": 42327,
+    "group": "model",
+    "sha256": "d141f7f4a086ca4bc6ddef85c4912bb8b74a9a71a4ef6a6a2aeeea0512ca15f3",
+    "url": "https://raw.githubusercontent.com/spatialmodel/inmap/v1.8.0/preproc.go"
+  },
+  "v1.8.0/science/chem/simplechem/chem.go": {
+    "bytes": 8095,
+    "group": "model",
+    "sha256": "9f891bfa945b08e35ac5920624c45863237a80228d93d0b8ef691501c7424ef3",
+    "url": "https://raw.githubusercontent.com/spatialmodel/inmap/v1.8.0/science/chem/simplechem/chem.go"
+  }
+}

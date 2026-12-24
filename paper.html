@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sulfur units in the US InMAP source–receptor matrix</title>
+<style>
+:root{--ink:#162e3c;--sea:#00665d;--line:#c8d6d6;--rust:#90401f}
+*{box-sizing:border-box}
+body{margin:0;background:#edf2f0;color:var(--ink);font:18px/1.55 Georgia,serif}
+main{max-width:920px;margin:auto;padding:5% 6% 7%;background:white}
+header,nav,h1,h2,h3,.head,table,figcaption,footer,.note{font-family:system-ui,sans-serif}
+header{border-top:6px solid var(--sea);padding-top:15px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.75rem;font-weight:650;letter-spacing:.1em;color:var(--sea)}
+h1{font-size:clamp(2.1rem,5vw,3.3rem);line-height:1.08;letter-spacing:-.044em;margin:.63em 0 .42em}
+h2{font-size:1.53rem;line-height:1.17;margin:1.6em 0 .5em;letter-spacing:-.022em}
+p{margin:.7em 0}a{color:var(--sea);text-underline-offset:.15em}
+.head,nav,footer,figcaption,.note{font-size:.9rem;line-height:1.55}
+nav{margin-top:10px;display:flex;gap:24px;flex-wrap:wrap}
+.abstract{border-block:1px solid var(--line);padding:15px 0;margin:24px 0}
+.abstract h2{font-size:1rem;margin:.1em 0;color:var(--sea)}
+.formula{padding:13px 18px;border-left:3px solid var(--sea);background:#f1f6f5}
+figure{margin:22px 0}.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.93rem;line-height:1.4;font-variant-numeric:tabular-nums}
+th,td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+thead{background:#e7efed}th{font-weight:620}figcaption{margin-top:9px;color:#405763}
+.good{color:var(--sea)}.bad{color:var(--rust)}
+footer{margin-top:2.1rem;border-top:2px solid var(--sea);padding-top:11px}
+@media(max-width:640px){main{padding:6%}body{font-size:17px}td,th{min-width:120px}}
+@media print{body{font-size:10.4pt;background:white}main{max-width:none;padding:0}nav{display:none}
+h1{font-size:27pt}h2{font-size:16pt}h1,h2{break-after:avoid}figure,.formula,footer{break-inside:avoid}
+table,figcaption,.head,footer,.note{font-size:9pt}.scroll{overflow:visible}td,th{min-width:0;padding:6px}
+a{color:inherit;text-decoration:none}p{widows:3;orphans:3}}
+</style>
+</head>
+<body>
+<main>
+<header><span>DATA AUDIT &nbsp; / &nbsp; AIR QUALITY</span><span>24 DECEMBER 2026</span></header>
+<h1>Sulfur units in the US InMAP source–receptor matrix</h1>
+<p class="head">GitHub user <strong>dIHlHIb</strong> · US ISRM 1.2.1 and 1.2.2</p>
+<nav aria-label="Companion files"><a href="README.md">Reproduce</a><a href="DETECTOR.md">Check a local file</a><a href="SOURCES.md">Data and methods</a></nav>
+<section class="abstract">
+<h2>Abstract</h2>
+<p>In 2021 the InMAP developers <a href="https://github.com/spatialmodel/inmap/pull/95">repaired two inverted sulfur mass ratios</a> and <a href="https://github.com/spatialmodel/inmap/releases/tag/v1.8.0">announced</a> that sulfate predictions from the US version would increase. We find strong evidence that the public US source–receptor matrix distributed as 1.2.2 retains the earlier response. With linear transfer fixed, the unit change multiplies secondary sulfate from emitted SO₂ by 2.2484. <strong>Agreement with two archived EPA model contrasts deteriorated.</strong> Of 12 WRF-Chem fuel contrasts, eight deteriorated, one improved, two depended on release height and one was unchanged. None establishes which response is closer to reality. In conditional calculations, a 2017 traffic total increases by 0.86%, an Iowa biorefinery cost gap narrows by 90% without changing order, and an illustrated control still costs more than its estimated benefit, so that study’s choice is unchanged. We do not show that any conclusion of these studies is wrong. We provide an offline way to identify known files and distinguish component arithmetic from atmospheric prediction.</p>
+</section>
+<h2>1. The 2021 repair and the historical response</h2>
+<p>The <a href="https://github.com/spatialmodel/inmap/pull/95">original repair</a> belongs to the model developers. The <a href="https://doi.org/10.1073/pnas.1816102116">2019 US analysis</a> predates it. The later <a href="https://github.com/EarthSciML/isrm.esm/commit/ccf359be">data update</a> documented changes to layers, metadata and compression while preserving response values. Our question is what a historical sulfur convention would imply for users of those coefficients.</p>
+<p>The <a href="https://github.com/spatialmodel/inmap/blob/v1.2.1/run.go">early US code</a> stores gas and particle sulfur as mass of sulfur. Let G = 64.0644, S = 32.0655 and A = 96.0632 g/mol be the coded molar masses of SO₂, S and sulfate. One mole of SO₂ should enter the model as S grams and, under complete oxidation without loss, yield A grams of sulfate. The early input ratio G/S and output ratio S/A instead give 42.72445 g. For a fixed linear transfer H from gas sulfur to particulate sulfur, replacing both ratios gives</p>
+<p class="formula">Historical response = (S/A) H (G/S).<br>Mass-consistent response = (A/S) H (S/G).<br><strong>K = (A/G)² = 57,675,864,964 / 25,651,545,921 ≈ 2.248436.</strong></p>
+<p>The earlier response is 0.444754 of the mass-consistent response under that assumption. A linear total B with isolated sulfur term B<sub>s</sub> becomes B + (K − 1)B<sub>s</sub>. For nonlinear outcomes we first change sulfate at each receptor. Neither background sulfate nor directly emitted primary particles follow this two-step path.</p>
+<h2>2. Identifying the distributed response</h2>
+<p>We compared the <a href="https://zenodo.org/records/2589760">original table</a>, its <a href="https://zenodo.org/records/3590127">revision</a> and <a href="https://zenodo.org/records/24700161">1.2.2</a>. The SO₂ mortality and dollar coefficients agree at all 52,411 sources and three heights. The early exposure columns differ. In the updated table, population weighting the sampled raw sulfate responses reproduces 90 positive rows within 0.00218%, plus three zeros. The first five rows at each height match <a href="https://zenodo.org/records/12571935">archived 1.2.1 slices</a> at all 786,165 sulfate entries. These overlapping boundary samples include duplicates.</p>
+<p>File continuity alone cannot identify the conversion. A separate forward calculation integrated surface burden and dry deposition on a coarse grid at three heights. We divided the physical prediction by the corresponding published response and normalized by the same ratio for primary particles. All six ratios, 2.228–2.484, are nearer to K than to unity. They share inputs. The test measures aggregate mass. In an earlier coarse spatial check, correlations of 0.926–0.939 fell short of 0.95. Transfer errors, missing upper-level output and adaptive grids preclude exact reconstruction of individual production runs.</p>
+<h2>3. Does rescaling improve agreement?</h2>
+<p>We applied the released marginal exposure coefficients to signed emission changes and compared the population-weighted mean with the same weighting of the detailed model fields. Road emissions stayed at ground level. At matched stacks, each height allocation was fixed across the two conventions. Bounds allow different mixtures at different stacks. They describe choices of release height, without a probability interpretation.</p>
+<figure>
+<div class="scroll"><table>
+<thead><tr><th scope="col">Signed contrast</th><th scope="col">Reference</th><th scope="col">Distributed</th><th scope="col">Sulfur × K</th><th scope="col">Absolute error</th></tr></thead>
+<tbody>
+<tr><th scope="row">Power · CAMx</th><td>0.05900</td><td>0.06824 to 0.08971</td><td>0.15342 to 0.20171</td><td class="bad">Larger</td></tr>
+<tr><th scope="row">Road · CMAQ</th><td>0.001513</td><td>0.002930</td><td>0.006588</td><td class="bad">Larger</td></tr>
+<tr><th scope="row">Stover ethanol · WRF-Chem</th><td>−0.008454</td><td>−0.003845 to −0.001255</td><td>−0.008645 to −0.002822</td><td class="good">Smaller</td></tr>
+</tbody></table></div>
+<figcaption>Table 1. Sulfate differences in μg/m³. The <a href="https://github.com/epa-kpc/RFMEVAL/tree/48ddf0ec2222d961a7155c7edea3745870e36b5b">EPA</a> and <a href="https://zenodo.org/records/166811">fuel</a> experiments include changes to multiple pollutants. The distributed-table calculations are distinct from historical full InMAP runs.</figcaption>
+</figure>
+<p>For a positive prediction x and target t, scaling makes absolute error larger when x/t exceeds 2/(K + 1) ≈ 0.61568. Even an underprediction can overshoot. For negative changes we compared the two absolute errors directly. The stover example improves throughout its height range. Eight other fuel cases get worse throughout. Two depend on height and one has no gas sulfur change.</p>
+<h2>4. What changes in published examples?</h2>
+<p>Under the <strong>original 2011 risk and valuation assumptions only</strong>, rescaling the $135.56 billion sulfur term in the 2019 study’s Table S2 changes the sum of printed components from $885.58 billion to $1,054.82 billion in 2011 dollars, or 19.11%. This is an accounting exercise. It gives no new national damage or mortality estimate. Only the paper’s Figure 3 grouping by sector, pollutant and release class changes leader, from ground agricultural ammonia to elevated coal-power SO₂. Coal power still leads by sector, primary particles by pollutant, and coal-power SO₂ among individual sector–pollutant pairs in Table S2.</p>
+<figure>
+<div class="scroll"><table>
+<thead><tr><th scope="col">Public use</th><th scope="col">Calculation with other inputs held fixed</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a href="https://doi.org/10.1073/pnas.2107402118">Road traffic, 2021</a></th><td>Across 3,108 counties and 13 vehicle types, including refuelling, the 2017 modeled count of 19,844.84 rounds to the published 19,800. The sulfur term changes from 137.02 to 308.07. The total becomes 20,015.89 at fixed marginal rates.</td></tr>
+<tr><th scope="row"><a href="https://inmap.run/blog/2022/12/15/tutorial/">Official tutorial, 2022</a></th><td>Displayed PM at one unpopulated receptor changes from 0.000182 to about 0.000259 μg/m³. The printed rows cannot recover a national health result.</td></tr>
+<tr><th scope="row"><a href="https://doi.org/10.1007/s10640-024-00946-y">Power controls, 2025</a></th><td>At the illustrated Indiana unit, mean sulfur benefit rises from $27,500 to $61,832 per study ton in 2017 dollars. It passes primary PM ($52,100), yet remains below the plotted sulfur control cost even allowing a conservative reading of $367,066. The study’s choice of no sulfur control at this unit is unchanged. No portfolio was reoptimized.</td></tr>
+<tr><th scope="row"><a href="https://doi.org/10.1021/acs.est.4c12920">Biorefineries, 2025</a></th><td>For the first risk function, case 2 minus 3A falls from $0.229 to $0.024 per 1,000 MJ in Iowa and from $0.245 to $0.087 in California. The six cases keep their order in both states under both risk functions, and the five multi-input cases keep a net health benefit.</td></tr>
+<tr><th scope="row"><a href="https://doi.org/10.1126/sciadv.aed7425">Regional exposure, 2026</a></th><td>For coal SO₂ alone, the South’s absolute disparity in 2002 and 2019 changes from 0.24 and 0.02 to about 0.540 and 0.045 μg/m³. The common factor cancels in both relative disparities of 10%. The study’s own Table S2 lists an independent estimate of 0.20 and 0.01 μg/m³, which is closer to the published values than to the rescaled ones.</td></tr>
+</tbody></table></div>
+<figcaption>Table 2. Four studies and one tutorial. Traffic and biorefinery results are reconstructed from public inputs. The other rows use printed, rounded or plotted values. All changes assume the historical sulfur response reached that step without an intervening adjustment.</figcaption>
+</figure>
+<p>For the biorefineries we projected the published locations, extracted five species at six source cells and evaluated the exponential at 52,411 receptors. Ground releases with the tutorial’s demographic factors reproduce the two sets of printed mortality values within 0.60% and 0.39%. Unadjusted demographics and elevated facility releases miss a 2% agreement criterion. Numerical agreement does not uniquely identify the authors’ inputs.</p>
+<h2>5. Limits and practical use</h2>
+<p>These are conditional model calculations. The atmospheric comparisons cannot tell which convention predicts actual SO₂ interventions better. Other species, meteorology and compensating errors matter. Published evidence points in both directions. <a href="https://doi.org/10.1029/2023GH000788">Gallagher et al. (2023)</a> reported that unscaled InMAP sulfate was about 48% below US monitors and published empirical scaling factors. We did not establish which conversion their runs used. A regenerated matrix can change transport, grid refinement and chemistry. A calibration may already absorb a scale difference. The two calculations need not bracket actual outcomes.</p>
+<p>Identify the file and the units of its input emissions. Check release layers, prior scaling and the isolated sulfur contribution. Keep both calculations when screening options. If a decision depends on the difference, obtain matched atmospheric runs, independent observations and actual control costs. The <a href="DETECTOR.md">offline checker</a> identifies sampled data values only. The <a href="SOURCES.md">methods and input register</a> records the assumptions and reproduction limits.</p>
+<footer><strong>Authorship and review.</strong> GitHub user dIHlHIb. The derivation, programs and text were produced with heavy use of AI systems. Separate AI reviews re-derived the unit conversion and recomputed the main numbers. No human expert or journal has reviewed this audit. Original text © 2026 dIHlHIb, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</footer>
+</main>
+</body>
+</html>

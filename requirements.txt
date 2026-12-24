@@ -1,0 +1,3 @@
+# Optional raw-input and model comparisons only. Use Python 3.14.
+numpy==2.5.5
+pypdf==7.4.2

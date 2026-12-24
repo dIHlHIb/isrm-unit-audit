@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite the audit and cite the original datasets and studies for any source values used."
+type: software
+title: "Sulfur units in the US InMAP source–receptor matrix"
+version: "1.0.0"
+date-released: "2026-12-24"
+authors:
+  - name: "dIHlHIb"
+license: MIT
+abstract: "Offline identification of known US ISRM coefficients and arithmetic sensitivity checks. The software is MIT licensed. The accompanying data audit and original analysis outputs are CC BY 4.0."
+keywords:
+  - InMAP
+  - ISRM
+  - sulfate
+  - reproducibility
+  - data audit
